@@ -65,7 +65,7 @@ class TestServerClientSystem:
                     pass
 
     def setup_method(self):
-        self.client = Client(os.getenv("SERVER_URL", "http://localhost:7000"), None)
+        self.client = Client(os.getenv("SERVER_URL", "http://127.0.0.1:7000"), None)
 
     def test_client_register_success(self):
         # arrange
