@@ -1,0 +1,25 @@
+# Public API, called by external consumers or the tests, not necessarily by src.
+from ru.hse.OperationException import OperationException
+from ru.hse.OperationResponse import OperationResponse
+from ru.hse.client.Client import Client
+from ru.hse.client.ApiClient import ApiClient
+
+Client.get_account_manager
+Client.register
+Client.login
+Client.logout
+Client.get_balance
+Client.withdraw
+Client.deposit
+ApiClient.ping
+OperationException.to_result_string
+OperationResponse.to_result_string
+OperationResponse.ACCOUNT_MANAGER_RESPONSE
+OperationResponse.NO_USER_INCORRECT_PASSWORD_RESPONSE
+OperationResponse.UNDEFINED_ERROR_RESPONSE
+OperationResponse.INCORRECT_SESSION_RESPONSE
+OperationResponse.SUCCEED_RESPONSE
+OperationResponse.NO_MONEY_RESPONSE
+OperationResponse.ENCODING_ERROR_RESPONSE
+OperationResponse.ALREADY_INITIATED_RESPONSE
+OperationResponse.NULL_ARGUMENT_EXCEPTION
