@@ -10,7 +10,7 @@ Exit code: 0
 
 ~~~~text
 All done! ✨ 🍰 ✨
-17 files would be left unchanged.
+16 files would be left unchanged.
 
 ~~~~
 
@@ -82,7 +82,7 @@ Exit code: 0
 [manager]	WARNING	Test in comment: shell is not a test name or id, ignoring
 [manager]	WARNING	Test in comment: host is not a test name or id, ignoring
 [manager]	WARNING	Test in comment: validated is not a test name or id, ignoring
-Run started:2026-12-04 12:16:22.484475+00:00
+Run started:2026-12-04 12:37:15.454784+00:00
 
 Test results:
 	No issues identified.
@@ -130,7 +130,7 @@ tests/ru/hse/client/TestServerlessClientIntegrationAuth.py ............  [ 63%]
 tests/ru/hse/client/TestServerlessClientIntegrationData.py ............. [ 81%]
 .............                                                            [100%]
 
-============================== 71 passed in 5.66s ==============================
+============================== 71 passed in 5.62s ==============================
 
 ~~~~
 
